@@ -1,0 +1,6 @@
+{
+  "name": "ThoughtCraft",
+  "description": "Professional portfolio and elite AI-powered LinkedIn content studio for trythoughtcraft.com, showcasing high-end narrative crafting and AI operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
